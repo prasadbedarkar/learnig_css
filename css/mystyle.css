@@ -1,0 +1,12 @@
+  .t_bg{
+    background-color: yellow;
+  }
+  .t_size{
+    font-size: 88px;
+  }
+  .t_color{
+    color: green;
+  }
+  .t_shadow{
+    text-shadow: 4px 4px 4px red;
+  }
